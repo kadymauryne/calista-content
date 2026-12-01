@@ -520,7 +520,7 @@
     "id": "cal-20261201-1830",
     "type": "reel",
     "scheduled_at": "2026-12-01T18:30:00Z",
-    "status": "pending",
+    "status": "published",
     "caption": "Et si l'IA nous ressemblait enfin ? ✨\n\nDes visages, des styles et des univers pensés avec notre sensibilité, tous créés par IA.\n\n👉 Découvre la galerie Calista : lien en bio.\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
     "rubrique": "L'effet waouh",
     "hook": "Et si l'IA nous ressemblait enfin ?",
@@ -548,7 +548,10 @@
       "mtT3IUPZbUrqHrBhbcLe",
       "Si9Jl4Whe8FNc99pd56G",
       "n2mnWCtQ7VeiBlwqJv4b"
-    ]
+    ],
+    "video_url": "https://cdn.jsdelivr.net/gh/kadymauryne/calista-content@eccfdb5510a007345e2f12bf6a99cc74390ba87f/videos/cal-20261201-1830.mp4",
+    "ig_media_id": "18119581463094054",
+    "published_at": "2026-12-01T18:31:27+00:00"
   },
   {
     "id": "cal-20261202-1230",
