@@ -557,7 +557,7 @@
     "id": "cal-20261202-1230",
     "type": "carousel",
     "scheduled_at": "2026-12-02T12:30:00Z",
-    "status": "pending",
+    "status": "published",
     "caption": "5 choses que tu peux créer avec l'IA. 👇\n\n1. Un portrait professionnel\n2. Une affiche publicitaire\n3. Un visuel de produit\n4. Une identité de marque\n5. Un visuel d'événement\n\nSwipe ➡️ Enregistre ce post et partage-le à un créatif.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
     "rubrique": "Éducation / inspiration",
     "source_ids": [
@@ -573,7 +573,9 @@
       "images/auto/LBZq8slwrjghAatQrsp8.jpg",
       "images/auto/mXZKLlwghDvQZNLDR5dt.jpg",
       "images/auto/zhmdWleMbWmYhiA2HMW6.jpg"
-    ]
+    ],
+    "ig_media_id": "18121558768810898",
+    "published_at": "2026-12-02T12:31:10+00:00"
   },
   {
     "id": "cal-20261204-1900",
