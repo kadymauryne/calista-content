@@ -158,9 +158,33 @@ def load_calendar():
     return load("config/calendrier.json")
 
 
+def norm_kw(k):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", k.upper()) if unicodedata.category(c) != "Mn").strip()
+
+
+def fiche_titles(ent):
+    """Titres des prompts gratuits de la fiche liée au mot-clé de l'entrée (ou None)."""
+    if not ent.get("keyword"):
+        return None
+    try:
+        with open(os.path.join(ROOT, "config", "fiches.json"), encoding="utf-8") as f:
+            data = json.load(f)
+    except (OSError, ValueError):
+        return None
+    titles = {norm_kw(k): v for k, v in data.items() if not k.startswith("_")}.get(norm_kw(ent["keyword"]))
+    return [t.lower() for t in titles] if titles else None
+
+
 def pick_calendar(ent, pool, prompts, history, taken, now, recent_days, last_cats, rng, reserved=()):
     """Choisit les visuels d'une entrée du calendrier. Renvoie None s'il n'y en a pas assez."""
     n = ent["n"]
+    ft = fiche_titles(ent)
+    if ft:
+        # Même visuels que la fiche reçue en DM : cohérence entre le Reel et ce que la personne obtient
+        cand = [p for p in prompts if not p.get("premium") and clean_title(p["title"]).lower() in ft]
+        if cand:
+            return rng.sample(cand, min(n, len(cand)))
     last_use = {}
     for h in history:
         last_use[h["id"]] = max(last_use.get(h["id"], ""), h["at"])

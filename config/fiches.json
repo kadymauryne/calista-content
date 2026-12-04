@@ -1,0 +1,36 @@
+{
+  "_aide": "Mot-clé -> prompts gratuits de la fiche (titres sans numéro). Les Reels/posts avec ce mot-clé montrent uniquement ces visuels, ceux que la personne reçoit en DM. Doit rester identique aux titres passés au workflow 'Créer une fiche de prompt'.",
+  "PORTRAIT": [
+    "Corporate woman",
+    "Corporate men"
+  ],
+  "PUB": [
+    "Pub sérum visage",
+    "Pub crème solaire",
+    "Pub gel douche luxe",
+    "Pub jus",
+    "Pub sneaker",
+    "Pub complément alimentaire",
+    "Pub lait de corps",
+    "Pub brume visage"
+  ],
+  "MARQUE": [
+    "Marque de thé Mau tea",
+    "Marque de poudre de moringa bio",
+    "Marque d'ébénisterie",
+    "IMAGE SAC"
+  ],
+  "AFFICHE": [
+    "AFFICHE VILLE",
+    "Affiche film",
+    "Affiche tech",
+    "Boisson",
+    "Sauce graine",
+    "Visuels Hotel",
+    "Voyage",
+    "affiche magazine"
+  ],
+  "DEFI": [
+    "Baddie"
+  ]
+}

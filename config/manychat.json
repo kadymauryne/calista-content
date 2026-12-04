@@ -1,4 +1,6 @@
 {
   "_aide": "Mots-clés dont le flux Manychat (commentaire -> DM -> fiche du prompt) est créé ET testé. Tant qu'un mot n'est pas ici, les posts qui le contiennent sont publiés sans l'appel à commenter. Exemple : [\"PORTRAIT\", \"PUB\"]. Accents et majuscules sans importance.",
-  "ready_keywords": []
+  "ready_keywords": [
+    "PORTRAIT"
+  ]
 }
