@@ -24,6 +24,11 @@ while True:
 print(len(docs), "documents")
 print("champs du 1er document :", sorted(docs[0].get("fields", {}).keys()))
 want = os.environ.get("TITLES", "")
+if want.strip() == "*titres*":
+    for d in sorted(docs, key=lambda d: ((pw.field(d, "category") or ""), (pw.field(d, "title") or ""))):
+        if not bool(pw.field(d, "premium")):
+            print("T |", pw.field(d, "category"), "|", pw.clean_title(pw.field(d, "title") or ""))
+    sys.exit(0)
 want = [w.strip().lower() for w in want.split("|") if w.strip()]
 for d in docs:
     f = d.get("fields", {})
