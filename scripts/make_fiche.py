@@ -54,21 +54,24 @@ def main():
                 "premium": bool(pw.field(d, "premium")), "category": pw.field(d, "category") or "",
                 "prompt": pw.field(d, "prompt") or "", "created": pw.field(d, "createdAt") or ""}
         if item["premium"]:
-            if item["category"] == category and item["image"].startswith("http"):
+            if item["image"].startswith("http"):
                 prem.append(item)
         elif item["title"].lower() in titles and item["prompt"].strip():
             free.append(item)
     free.sort(key=lambda i: titles.index(i["title"].lower()))
     if not free:
         sys.exit("Aucun prompt gratuit trouvé pour ces titres.")
+    # aperçus premium : d'abord la catégorie demandée, puis les plus récents
+    prem.sort(key=lambda i: (i["category"] != category, ""), reverse=False)
     prem.sort(key=lambda i: i["created"], reverse=True)
+    prem.sort(key=lambda i: i["category"] != category)
     prem = prem[:teasers]
 
     cards = []
     for i, p in enumerate(free, 1):
         cards.append(f'''<section class="card">
   <img src="{html.escape(p['image'])}" alt="{html.escape(p['title'])}" loading="lazy">
-  <h2>{html.escape(re.sub(r'\\s*\\d+$', '', p['title']))} <span>· prompt gratuit</span></h2>
+  <h2>{html.escape(pw.clean_title(p['title']))} <span>· prompt gratuit</span></h2>
   <pre id="p{i}">{html.escape(p['prompt'].strip())}</pre>
   <button onclick="copier('p{i}', this)">Copier le prompt</button>
 </section>''')
