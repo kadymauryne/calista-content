@@ -17,6 +17,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import unicodedata
 from datetime import datetime, timezone
 
 API = "https://graph.instagram.com/v21.0"
@@ -149,6 +150,29 @@ def publish(post):
     raise ValueError(f"Type inconnu: {kind}")
 
 
+def norm_kw(k):
+    return "".join(c for c in unicodedata.normalize("NFD", k.upper()) if unicodedata.category(c) != "Mn").strip()
+
+
+def apply_keyword(post):
+    """Un post avec « Commente MOT » n'est publié tel quel que si le flux Manychat de ce mot est prêt
+    (config/manychat.json). Sinon on publie la version sans mot-clé : jamais de promesse non tenue."""
+    kw = post.get("keyword")
+    if not kw:
+        return
+    try:
+        with open(os.path.join(os.path.dirname(__file__), "..", "config", "manychat.json"), encoding="utf-8") as f:
+            ready = {norm_kw(k) for k in json.load(f).get("ready_keywords", [])}
+    except (OSError, ValueError):
+        ready = set()
+    post["keyword_active"] = norm_kw(kw) in ready
+    if not post["keyword_active"]:
+        post["caption"] = post.get("caption_fallback", post.get("caption", ""))
+        if post.get("cta_fallback"):
+            post["cta"] = post["cta_fallback"]
+        print(f"   mot-clé {kw} pas encore activé : version sans mot-clé.")
+
+
 def main():
     with open(QUEUE, encoding="utf-8") as f:
         posts = json.load(f)
@@ -164,6 +188,7 @@ def main():
             print("   [DRY_RUN] rien n'est envoyé à Instagram.")
             continue
         try:
+            apply_keyword(post)
             post["ig_media_id"] = publish(post)
             post["status"] = "published"
             post["published_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")

@@ -161,15 +161,25 @@ def load_calendar():
 def pick_calendar(ent, pool, prompts, history, taken, now, recent_days, last_cats, rng):
     """Choisit les visuels d'une entrée du calendrier. Renvoie None s'il n'y en a pas assez."""
     n = ent["n"]
+    last_use = {}
+    for h in history:
+        last_use[h["id"]] = max(last_use.get(h["id"], ""), h["at"])
+    kws = [k.lower() for k in ent.get("keywords", [])]
+
+    def keep(c):
+        return [p for p in c if any(k in p["title"].lower() for k in kws)] if kws else c
+
     if ent.get("reuse_recent"):
         cutoff = (now - timedelta(days=recent_days)).isoformat()
         ids = {h["id"] for h in history if h["at"] >= cutoff}
         cand = [p for p in prompts if p["id"] in ids and p["id"] not in taken]
     else:
-        cand = [p for p in pool if p["id"] not in taken]
-    kws = [k.lower() for k in ent.get("keywords", [])]
-    if kws:
-        cand = [p for p in cand if any(k in p["title"].lower() for k in kws)]
+        cand = keep([p for p in pool if p["id"] not in taken])
+    oldest_first = False
+    if len(cand) < n and not kws and not ent.get("reuse_recent"):
+        # Stock neuf insuffisant : on reprend les visuels publiés il y a le plus longtemps
+        cand = sorted((p for p in prompts if p["id"] not in taken), key=lambda p: last_use.get(p["id"], ""))
+        oldest_first = True
     if len(cand) < n:
         return None
     if ent.get("mix"):
@@ -179,13 +189,23 @@ def pick_calendar(ent, pool, prompts, history, taken, now, recent_days, last_cat
             opts = [p for p in left if p["category"] == cat] or left
             if not opts:
                 return None
-            picks.append(rng.choice(opts))
+            picks.append(opts[0] if oldest_first else rng.choice(opts))
         return picks
-    cat = ent.get("category") or pick_category(cand, taken, n, last_cats, rng)
+    cat = ent.get("category")
+    if cat:
+        same = [p for p in cand if p["category"] == cat]
+        if len(same) < n and not kws:
+            same = sorted((p for p in prompts if p["category"] == cat and p["id"] not in taken),
+                          key=lambda p: last_use.get(p["id"], ""))
+            oldest_first = True
+        if len(same) < n:
+            return None
+        return same[:n] if oldest_first else rng.sample(same, n)
+    cat = pick_category(cand, taken, n, last_cats, rng)
     same = [p for p in cand if p["category"] == cat]
-    if not cat or len(same) < n:
-        return rng.sample(cand, n) if not ent.get("category") else None
-    return rng.sample(same, n)
+    if cat and len(same) >= n:
+        return rng.sample(same, n)
+    return cand[:n] if oldest_first else rng.sample(cand, n)
 
 
 def calendar_entry(ent, picks, cal):
@@ -195,6 +215,10 @@ def calendar_entry(ent, picks, cal):
     entry = {"id": f"cal-{ent['date'].replace('-', '')}-{ent['time'].replace(':', '')}",
              "type": ent["kind"], "scheduled_at": stamp, "status": "pending",
              "caption": f"{ent['caption']}\n\n{tags}".strip(), "rubrique": ent.get("rubrique", "")}
+    if ent.get("keyword"):
+        entry["keyword"] = ent["keyword"]
+        entry["caption_fallback"] = f"{ent['caption_fallback']}\n\n{tags}".strip()
+        entry["cta_fallback"] = ent.get("cta_fallback", "")
     if ent["kind"] == "reel":
         entry["hook"], entry["cta"] = ent["hook"], ent["cta"]
         entry["slides"] = [{"image": p["image"],
