@@ -158,13 +158,18 @@ def load_calendar():
     return load("config/calendrier.json")
 
 
-def pick_calendar(ent, pool, prompts, history, taken, now, recent_days, last_cats, rng):
+def pick_calendar(ent, pool, prompts, history, taken, now, recent_days, last_cats, rng, reserved=()):
     """Choisit les visuels d'une entrée du calendrier. Renvoie None s'il n'y en a pas assez."""
     n = ent["n"]
     last_use = {}
     for h in history:
         last_use[h["id"]] = max(last_use.get(h["id"], ""), h["at"])
     kws = [k.lower() for k in ent.get("keywords", [])]
+    if not kws and reserved:
+        # Visuels réservés à un contenu précis (ex. le défi) : les autres posts n'y touchent pas
+        res = [r.lower() for r in reserved]
+        pool = [p for p in pool if not any(r in p["title"].lower() for r in res)]
+        prompts = [p for p in prompts if not any(r in p["title"].lower() for r in res)]
 
     def keep(c):
         return [p for p in c if any(k in p["title"].lower() for k in kws)] if kws else c
@@ -295,7 +300,8 @@ def main():
         stamp = when.strftime("%Y-%m-%dT%H:%M:00Z")
         if ent:
             picks = None if ent.get("draft") else pick_calendar(ent, pool, prompts, history, taken, now,
-                                                                cal.get("recent_days", 45), last_cats, rng)
+                                                                cal.get("recent_days", 45), last_cats, rng,
+                                                                cal.get("reserve_keywords", []))
             if ent.get("draft") or not picks:
                 why = ent.get("draft") or "Pas assez de visuels adaptés dans la galerie (voir mots-clés/catégories du calendrier)."
                 print(f"- {stamp}  {kind.upper()} BROUILLON [{ent.get('rubrique', '')}] : {why}")

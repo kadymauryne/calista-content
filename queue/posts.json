@@ -613,39 +613,5 @@
     "video_url": "https://cdn.jsdelivr.net/gh/kadymauryne/calista-content@5216ec5e01e1e39c3943cf4897726914f21bf9b4/videos/cal-20261204-1900.mp4",
     "ig_media_id": "18131899066884095",
     "published_at": "2026-12-04T19:01:25+00:00"
-  },
-  {
-    "id": "cal-20261207-1230",
-    "type": "reel",
-    "scheduled_at": "2026-12-07T12:30:00Z",
-    "status": "pending",
-    "caption": "Pas besoin d'un studio pour préparer un portrait soigné. 📸\n\nPour un bon portrait IA, précise toujours : le sujet, le décor, la lumière, le cadrage et le style.\n\n👉 Découvre les prompts sur Calista : lien en bio.\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
-    "rubrique": "Apprendre l'IA",
-    "hook": "Pas besoin d'un studio pour un portrait soigné.",
-    "cta": "Découvre les prompts sur Calista",
-    "slides": [
-      {
-        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789650350928-Photo%20d'identit%C3%A9.jpeg?alt=media&token=38d22dab-66fb-42ae-b821-e7936b8c6b0b",
-        "text": "Photo d'identité"
-      },
-      {
-        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789805439058-1000421590.png?alt=media&token=045c9177-dc1b-4d9d-808f-8a54f6b4b464",
-        "text": "Baddie"
-      },
-      {
-        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1790849892820-1000439917.png?alt=media&token=3b26c2fb-63c8-466a-bc95-5412571d4dc7",
-        "text": "Jeune femme africaine"
-      },
-      {
-        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789715006610-1000420042.png?alt=media&token=a0e722cd-a935-4183-9bac-2c86e0ba74f3",
-        "text": "Homme noir"
-      }
-    ],
-    "source_ids": [
-      "r8Zzf9FnVpKX4oPzaB6M",
-      "FZHBqpDw3eS6ff7WnyEY",
-      "AbpiaEL4A7wa7ZZHnwFN",
-      "cr8Le4H5OeKPiUjPCW4v"
-    ]
   }
 ]
