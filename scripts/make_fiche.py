@@ -56,9 +56,9 @@ def main():
         if item["premium"]:
             if item["image"].startswith("http"):
                 prem.append(item)
-        elif item["title"].lower() in titles and item["prompt"].strip():
+        elif pw.clean_title(item["title"]).lower() in titles and item["prompt"].strip():
             free.append(item)
-    free.sort(key=lambda i: titles.index(i["title"].lower()))
+    free.sort(key=lambda i: titles.index(pw.clean_title(i["title"]).lower()))
     if not free:
         sys.exit("Aucun prompt gratuit trouvé pour ces titres.")
     # aperçus premium : d'abord la catégorie demandée, puis les plus récents
