@@ -581,7 +581,7 @@
     "id": "cal-20261204-1900",
     "type": "reel",
     "scheduled_at": "2026-12-04T19:00:00Z",
-    "status": "pending",
+    "status": "published",
     "caption": "Une idée peut devenir une campagne. 🎯\n\nUn produit, une intention, un prompt : des visuels publicitaires créés par IA, sans shooting.\n\n👉 Retrouve l'inspiration sur Calista : lien en bio.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
     "rubrique": "Application pro",
     "hook": "Une idée peut devenir une campagne.",
@@ -609,7 +609,10 @@
       "Dz5L9ZvGU3UE3KHTO8ky",
       "jUty484SFnCCD6tR3ZLy",
       "ChyshZW7mlyH624AC9Am"
-    ]
+    ],
+    "video_url": "https://cdn.jsdelivr.net/gh/kadymauryne/calista-content@5216ec5e01e1e39c3943cf4897726914f21bf9b4/videos/cal-20261204-1900.mp4",
+    "ig_media_id": "18131899066884095",
+    "published_at": "2026-12-04T19:01:25+00:00"
   },
   {
     "id": "cal-20261207-1230",
