@@ -613,5 +613,160 @@
     "video_url": "https://cdn.jsdelivr.net/gh/kadymauryne/calista-content@5216ec5e01e1e39c3943cf4897726914f21bf9b4/videos/cal-20261204-1900.mp4",
     "ig_media_id": "18131899066884095",
     "published_at": "2026-12-04T19:01:25+00:00"
+  },
+  {
+    "id": "cal-20261207-1230",
+    "type": "reel",
+    "scheduled_at": "2026-12-07T12:30:00Z",
+    "status": "pending",
+    "caption": "Tu veux cette photo ? 👀\n\nAu programme : portrait IA premium.\n\nCommente PORTRAIT et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
+    "rubrique": "S1 - Portrait IA premium",
+    "keyword": "PORTRAIT",
+    "caption_fallback": "Tu veux cette photo ? 👀\n\nAu programme : portrait IA premium.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
+    "cta_fallback": "Retrouve les prompts sur Calista",
+    "hook": "Tu veux cette photo ?",
+    "cta": "Commente PORTRAIT pour le prompt",
+    "slides": [
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789657388973-Corporate%20woman%201.png?alt=media&token=4b88f30e-fd6f-40f7-88d4-be9ea30066a0",
+        "text": "Corporate woman"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789718710413-1000420096.png?alt=media&token=bf3b67ba-2119-43cb-b4a6-9c17e5194c2c",
+        "text": "Corporate woman"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789658017265-Corporate%20men%201.png?alt=media&token=9d87be22-3981-4d77-96ab-e575b3cfd718",
+        "text": "Corporate men"
+      }
+    ],
+    "source_ids": [
+      "jVGcDIThOUl5tFJPVLu2",
+      "lxJVmMPR6r2cy98M9bLs",
+      "AwnFc1vAyu5vRdKynhTT"
+    ]
+  },
+  {
+    "id": "cal-20261208-1830",
+    "type": "carousel",
+    "scheduled_at": "2026-12-08T18:30:00Z",
+    "status": "pending",
+    "caption": "Ton portrait fait trop IA ? 👀\n\n3 détails qui changent tout :\n1. La lumière : précise sa direction et sa douceur (lumière naturelle de fenêtre, par exemple)\n2. La peau : demande une texture naturelle, pas un rendu trop lisse\n3. Le regard et le cadrage : indique l'angle, la distance et l'expression\n\nEnregistre ce post pour ton prochain portrait. 🔖\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
+    "rubrique": "S1 - 3 détails qui rendent un portrait IA plus réaliste",
+    "source_ids": [
+      "P2Mm4ZabsC9fFEHxBFm5",
+      "2LXO12sfFyOminqFmcZ0",
+      "fgI6fnFhdYxBvmkgP4qM",
+      "a6sBTY5FC8c3Zbefvvw4",
+      "nHCnhlKEtNmkYQCTHnGi"
+    ],
+    "images": [
+      "images/auto/P2Mm4ZabsC9fFEHxBFm5.jpg",
+      "images/auto/2LXO12sfFyOminqFmcZ0.jpg",
+      "images/auto/fgI6fnFhdYxBvmkgP4qM.jpg",
+      "images/auto/a6sBTY5FC8c3Zbefvvw4.jpg",
+      "images/auto/nHCnhlKEtNmkYQCTHnGi.jpg"
+    ]
+  },
+  {
+    "id": "cal-20261209-1230",
+    "type": "reel",
+    "scheduled_at": "2026-12-09T12:30:00Z",
+    "status": "pending",
+    "caption": "Tiens, je t'offre le prompt ! 👀\n\nAu programme : démo d'un prompt portrait.\n\nCommente PORTRAIT et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
+    "rubrique": "S1 - Démo d'un prompt portrait",
+    "keyword": "PORTRAIT",
+    "caption_fallback": "Tiens, je t'offre le prompt ! 👀\n\nAu programme : démo d'un prompt portrait.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
+    "cta_fallback": "Retrouve les prompts sur Calista",
+    "hook": "Tiens, je t'offre le prompt !",
+    "cta": "Commente PORTRAIT pour le prompt",
+    "slides": [
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789657388973-Corporate%20woman%201.png?alt=media&token=4b88f30e-fd6f-40f7-88d4-be9ea30066a0",
+        "text": "Corporate woman"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789718710413-1000420096.png?alt=media&token=bf3b67ba-2119-43cb-b4a6-9c17e5194c2c",
+        "text": "Corporate woman"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789658017265-Corporate%20men%201.png?alt=media&token=9d87be22-3981-4d77-96ab-e575b3cfd718",
+        "text": "Corporate men"
+      }
+    ],
+    "source_ids": [
+      "jVGcDIThOUl5tFJPVLu2",
+      "lxJVmMPR6r2cy98M9bLs",
+      "AwnFc1vAyu5vRdKynhTT"
+    ]
+  },
+  {
+    "id": "cal-20261211-1900",
+    "type": "reel",
+    "scheduled_at": "2026-12-11T19:00:00Z",
+    "status": "pending",
+    "caption": "Regarde ce que l'IA peut faire ! 👀\n\nAu programme : photo simple → portrait pro.\n\nCommente PHOTO et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
+    "rubrique": "S1 - Photo simple → portrait pro",
+    "keyword": "PHOTO",
+    "caption_fallback": "Regarde ce que l'IA peut faire ! 👀\n\nAu programme : photo simple → portrait pro.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
+    "cta_fallback": "Retrouve les prompts sur Calista",
+    "hook": "Regarde ce que l'IA peut faire !",
+    "cta": "Commente PHOTO pour le prompt",
+    "slides": [
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1793878762729-326424.png?alt=media&token=cb5ae216-1e6b-480c-a1ee-94b5eb9fd87a",
+        "text": "JFA"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1790202843597-1000428668.png?alt=media&token=79cf96ca-c8c4-49b9-95a4-6575a2b984fc",
+        "text": "Jeune femme africaine"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1790203103277-1000428694.png?alt=media&token=86cebd9e-78f0-499f-9684-b4fd7204f3a1",
+        "text": "Homme noir"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789825933163-ChatGPT%20Image%2019%20sept.%202026%2C%2013_51_36.png?alt=media&token=e314492f-1166-4bb9-a8d0-83fc3a78e211",
+        "text": "Mariage"
+      }
+    ],
+    "source_ids": [
+      "dD2HZMF3aenxyrSBTJhv",
+      "a55bDH22mPBiMSkGQvbr",
+      "a8NZwfypx8uTp2KQCq5Z",
+      "9wvgFF2mLjI0W5yuFEsx"
+    ]
+  },
+  {
+    "id": "cal-20261212-1100",
+    "type": "reel",
+    "scheduled_at": "2026-12-12T11:00:00Z",
+    "status": "pending",
+    "caption": "Tu choisis lequel ? 👀\n\nAu programme : 3 styles de portraits.\n\nCommente STYLE et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
+    "rubrique": "S1 - 3 styles de portraits",
+    "keyword": "STYLE",
+    "caption_fallback": "Tu choisis lequel ? 👀\n\nAu programme : 3 styles de portraits.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
+    "cta_fallback": "Retrouve les prompts sur Calista",
+    "hook": "Tu choisis lequel ?",
+    "cta": "Commente STYLE pour le prompt",
+    "slides": [
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1790328463384-Jeune%20fille%20africaine%2024.png?alt=media&token=e8937b27-cb80-4a28-a66c-b7b3e065fdc5",
+        "text": "Jeune femme africaine"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1790202118917-1000428664.png?alt=media&token=69ab81d0-3cb4-4a5b-930b-0a2e89aeccff",
+        "text": "Jeune femme africaine"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1790849892820-1000439917.png?alt=media&token=3b26c2fb-63c8-466a-bc95-5412571d4dc7",
+        "text": "Jeune femme africaine"
+      }
+    ],
+    "source_ids": [
+      "jl8ImSkAUoYTy9TUoGPV",
+      "Buxh0ibvMUf0Rpf7wa5N",
+      "AbpiaEL4A7wa7ZZHnwFN"
+    ]
   }
 ]
