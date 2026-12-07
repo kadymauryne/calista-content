@@ -768,5 +768,42 @@
       "Buxh0ibvMUf0Rpf7wa5N",
       "AbpiaEL4A7wa7ZZHnwFN"
     ]
+  },
+  {
+    "id": "cal-20261214-1230",
+    "type": "reel",
+    "scheduled_at": "2026-12-14T12:30:00Z",
+    "status": "pending",
+    "caption": "Enfin, ça nous ressemble ! 👀\n\nAu programme : portrait beauté peau noire.\n\nCommente BEAUTÉ et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
+    "rubrique": "S2 - Portrait beauté peau noire",
+    "keyword": "BEAUTÉ",
+    "caption_fallback": "Enfin, ça nous ressemble ! 👀\n\nAu programme : portrait beauté peau noire.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
+    "cta_fallback": "Retrouve les prompts sur Calista",
+    "hook": "Enfin, ça nous ressemble !",
+    "cta": "Commente BEAUTÉ pour le prompt",
+    "slides": [
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789715006610-1000420042.png?alt=media&token=a0e722cd-a935-4183-9bac-2c86e0ba74f3",
+        "text": "Homme noir"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1796417229731-Portrait%20professionnel%20d%E2%80%99une%20femme%20d%E2%80%99affaires%20noire.png?alt=media&token=48d78924-8922-4c7c-bcdc-9cc4bf39d242",
+        "text": "JFN"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1793049974284-Portrait%20r%C3%A9tro%20en%20voiture%20rouge%20au%20coucher%20du%20soleil.png?alt=media&token=e6ab1dd3-9899-4867-aa2f-af65a935558c",
+        "text": "JEUNE HOMME NOIR"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1794916959395-Portrait%20en%20velours%20rouge%20et%20lumi%C3%A8re%20dor%C3%A9e.png?alt=media&token=f33fb6ef-f3b0-4796-a9e8-0927cc9673d3",
+        "text": "JNH"
+      }
+    ],
+    "source_ids": [
+      "cr8Le4H5OeKPiUjPCW4v",
+      "1fXGgkuuh0DOR2qlD1F7",
+      "GDJCituWliJejMEoGQwC",
+      "TPrp1vr45jelLQ3kkYZo"
+    ]
   }
 ]
