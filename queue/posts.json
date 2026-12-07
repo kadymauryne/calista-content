@@ -618,7 +618,7 @@
     "id": "cal-20261207-1230",
     "type": "reel",
     "scheduled_at": "2026-12-07T12:30:00Z",
-    "status": "pending",
+    "status": "published",
     "caption": "Tu veux cette photo ? 👀\n\nAu programme : portrait IA premium.\n\nCommente PORTRAIT et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
     "rubrique": "S1 - Portrait IA premium",
     "keyword": "PORTRAIT",
@@ -644,7 +644,11 @@
       "jVGcDIThOUl5tFJPVLu2",
       "lxJVmMPR6r2cy98M9bLs",
       "AwnFc1vAyu5vRdKynhTT"
-    ]
+    ],
+    "keyword_active": true,
+    "video_url": "https://cdn.jsdelivr.net/gh/kadymauryne/calista-content@c9269932e7f4f3d58fbc2dfaaf08d76b7388aaa5/videos/cal-20261207-1230.mp4",
+    "ig_media_id": "17877726000639674",
+    "published_at": "2026-12-07T12:31:39+00:00"
   },
   {
     "id": "cal-20261208-1830",
