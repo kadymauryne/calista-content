@@ -654,7 +654,7 @@
     "id": "cal-20261208-1830",
     "type": "carousel",
     "scheduled_at": "2026-12-08T18:30:00Z",
-    "status": "pending",
+    "status": "published",
     "caption": "Ton portrait fait trop IA ? 👀\n\n3 détails qui changent tout :\n1. La lumière : précise sa direction et sa douceur (lumière naturelle de fenêtre, par exemple)\n2. La peau : demande une texture naturelle, pas un rendu trop lisse\n3. Le regard et le cadrage : indique l'angle, la distance et l'expression\n\nEnregistre ce post pour ton prochain portrait. 🔖\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
     "rubrique": "S1 - 3 détails qui rendent un portrait IA plus réaliste",
     "source_ids": [
@@ -670,7 +670,9 @@
       "images/auto/fgI6fnFhdYxBvmkgP4qM.jpg",
       "images/auto/a6sBTY5FC8c3Zbefvvw4.jpg",
       "images/auto/nHCnhlKEtNmkYQCTHnGi.jpg"
-    ]
+    ],
+    "ig_media_id": "18208899631376784",
+    "published_at": "2026-12-08T18:30:57+00:00"
   },
   {
     "id": "cal-20261209-1230",
