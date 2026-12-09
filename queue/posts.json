@@ -678,7 +678,7 @@
     "id": "cal-20261209-1230",
     "type": "reel",
     "scheduled_at": "2026-12-09T12:30:00Z",
-    "status": "pending",
+    "status": "published",
     "caption": "Tiens, je t'offre le prompt ! 👀\n\nAu programme : démo d'un prompt portrait.\n\nCommente PORTRAIT et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
     "rubrique": "S1 - Démo d'un prompt portrait",
     "keyword": "PORTRAIT",
@@ -704,7 +704,11 @@
       "jVGcDIThOUl5tFJPVLu2",
       "lxJVmMPR6r2cy98M9bLs",
       "AwnFc1vAyu5vRdKynhTT"
-    ]
+    ],
+    "keyword_active": true,
+    "video_url": "https://cdn.jsdelivr.net/gh/kadymauryne/calista-content@87632915fa80b14a0bafcf6cf4df1ea4b7835114/videos/cal-20261209-1230.mp4",
+    "ig_media_id": "18134015251843141",
+    "published_at": "2026-12-09T12:31:47+00:00"
   },
   {
     "id": "cal-20261211-1900",
