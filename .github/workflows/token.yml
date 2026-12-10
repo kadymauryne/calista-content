@@ -2,7 +2,7 @@ name: Vérifier le jeton Instagram
 
 on:
   schedule:
-    - cron: "23 6 * * 1"     # chaque lundi matin
+    - cron: "23 6 * * 1"     # chaque lundi matin (le jeton est prolongé de 60 jours à chaque fois)
   workflow_dispatch: {}
 
 jobs:
@@ -13,4 +13,5 @@ jobs:
       - name: Vérifier et prolonger le jeton
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          GH_TOKEN: ${{ secrets.SECRETS_TOKEN }}
         run: python3 scripts/check_token.py

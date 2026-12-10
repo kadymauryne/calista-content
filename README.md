@@ -13,3 +13,8 @@ Secrets GitHub à créer (Settings > Secrets and variables > Actions) : `IG_TOKE
 ## Calendrier éditorial Décembre 2026 - Janvier 2027
 
 `config/calendrier.json` contient les 27 publications du calendrier (date, heure, format, accroche, légende, type de visuels). Chaque dimanche à 20 h, `scripts/plan_week.py` remplit la file de la semaine suivante : pour les dates couvertes par le calendrier il suit le calendrier, sinon il suit `config/schedule.json`. Une entrée marquée `draft` (ou sans visuels adaptés) est créée en brouillon et n'est jamais publiée tant que son statut n'est pas passé à `pending` dans `queue/posts.json`.
+
+## Renouvellement automatique du jeton Instagram
+Chaque lundi, `token.yml` prolonge le jeton de 60 jours et l'enregistre dans le secret `IG_TOKEN`.
+Il a besoin du secret `SECRETS_TOKEN` : une clé GitHub (fine-grained) limitée au dépôt `calista-content`,
+avec la permission « Secrets : Read and write ».
