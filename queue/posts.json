@@ -714,14 +714,14 @@
     "id": "cal-20261211-1900",
     "type": "reel",
     "scheduled_at": "2026-12-11T19:00:00Z",
-    "status": "pending",
-    "caption": "Regarde ce que l'IA peut faire ! 👀\n\nAu programme : photo simple → portrait pro.\n\nCommente PHOTO et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
+    "status": "published",
+    "caption": "Regarde ce que l'IA peut faire ! 👀\n\nAu programme : photo simple → portrait pro.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
     "rubrique": "S1 - Photo simple → portrait pro",
     "keyword": "PHOTO",
     "caption_fallback": "Regarde ce que l'IA peut faire ! 👀\n\nAu programme : photo simple → portrait pro.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
     "cta_fallback": "Retrouve les prompts sur Calista",
     "hook": "Regarde ce que l'IA peut faire !",
-    "cta": "Commente PHOTO pour le prompt",
+    "cta": "Retrouve les prompts sur Calista",
     "slides": [
       {
         "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1793878762729-326424.png?alt=media&token=cb5ae216-1e6b-480c-a1ee-94b5eb9fd87a",
@@ -745,7 +745,11 @@
       "a55bDH22mPBiMSkGQvbr",
       "a8NZwfypx8uTp2KQCq5Z",
       "9wvgFF2mLjI0W5yuFEsx"
-    ]
+    ],
+    "keyword_active": false,
+    "video_url": "https://cdn.jsdelivr.net/gh/kadymauryne/calista-content@d1c76f57e4ae46d2e774f2f0e20a6cec319cee50/videos/cal-20261211-1900.mp4",
+    "ig_media_id": "18106897892649176",
+    "published_at": "2026-12-11T19:09:19+00:00"
   },
   {
     "id": "cal-20261212-1100",
