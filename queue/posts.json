@@ -755,14 +755,14 @@
     "id": "cal-20261212-1100",
     "type": "reel",
     "scheduled_at": "2026-12-12T11:00:00Z",
-    "status": "pending",
-    "caption": "Tu choisis lequel ? 👀\n\nAu programme : 3 styles de portraits.\n\nCommente STYLE et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
+    "status": "published",
+    "caption": "Tu choisis lequel ? 👀\n\nAu programme : 3 styles de portraits.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
     "rubrique": "S1 - 3 styles de portraits",
     "keyword": "STYLE",
     "caption_fallback": "Tu choisis lequel ? 👀\n\nAu programme : 3 styles de portraits.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
     "cta_fallback": "Retrouve les prompts sur Calista",
     "hook": "Tu choisis lequel ?",
-    "cta": "Commente STYLE pour le prompt",
+    "cta": "Retrouve les prompts sur Calista",
     "slides": [
       {
         "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1790328463384-Jeune%20fille%20africaine%2024.png?alt=media&token=e8937b27-cb80-4a28-a66c-b7b3e065fdc5",
@@ -781,7 +781,11 @@
       "jl8ImSkAUoYTy9TUoGPV",
       "Buxh0ibvMUf0Rpf7wa5N",
       "AbpiaEL4A7wa7ZZHnwFN"
-    ]
+    ],
+    "keyword_active": false,
+    "video_url": "https://cdn.jsdelivr.net/gh/kadymauryne/calista-content@c37001964eb65505d94061309454871fa4fda50a/videos/cal-20261212-1100.mp4",
+    "ig_media_id": "17959048146279396",
+    "published_at": "2026-12-12T11:01:49+00:00"
   },
   {
     "id": "cal-20261214-1230",
