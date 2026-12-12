@@ -28,9 +28,15 @@ if new:
     print(f"::add-mask::{new}")
 print(f"Jeton prolongé : valide encore environ {days} jours.")
 
-if new and os.environ.get("GH_TOKEN"):
+gh_token = "".join(os.environ.get("GH_TOKEN", "").split())   # retire espaces et retours à la ligne collés par erreur
+if gh_token:
+    kind = "github_pat_ (clé fine-grained)" if gh_token.startswith("github_pat_") else \
+           "ghp_ (clé classique)" if gh_token.startswith("ghp_") else "INCONNU : ce n'est pas une clé GitHub"
+    print(f"Diagnostic SECRETS_TOKEN : {len(gh_token)} caractères, type {kind}.")
+if new and gh_token:
+    env = dict(os.environ, GH_TOKEN=gh_token)
     r = subprocess.run(["gh", "secret", "set", "IG_TOKEN", "--repo", os.environ["GITHUB_REPOSITORY"]],
-                       input=new, text=True, capture_output=True)
+                       input=new, text=True, capture_output=True, env=env)
     if r.returncode != 0:
         sys.exit("Le nouveau jeton n'a pas pu être enregistré dans GitHub : " + r.stderr[-300:])
     print("Nouveau jeton enregistré dans les secrets GitHub : rien à faire de ton côté.")
