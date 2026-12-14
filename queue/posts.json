@@ -823,5 +823,175 @@
       "GDJCituWliJejMEoGQwC",
       "TPrp1vr45jelLQ3kkYZo"
     ]
+  },
+  {
+    "id": "cal-20261215-1830",
+    "type": "carousel",
+    "scheduled_at": "2026-12-15T18:30:00Z",
+    "status": "pending",
+    "caption": "Garde ces idées sous la main. 💄\n\n5 idées de prompts beauté à tester :\n1. Un gros plan avec un teint lumineux\n2. Un maquillage graphique et coloré\n3. Un portrait beauté éditorial, fond uni\n4. Une peau soignée, rendu skincare\n5. Un look glossy, lumière douce\n\nEnregistre pour plus tard. 🔖\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
+    "rubrique": "S2 - Idées de prompts beauté",
+    "source_ids": [
+      "XL9jJi9l90TLSpQTWPzK",
+      "OypcxBmRj9zueZsZNW3R",
+      "yskRi0C3kWMfDCaGMqwJ",
+      "7WXs7iffTxeeEN7j3Xfk",
+      "dxsXVh8G7H3RLkdRp9mA"
+    ],
+    "images": [
+      "images/auto/XL9jJi9l90TLSpQTWPzK.jpg",
+      "images/auto/OypcxBmRj9zueZsZNW3R.jpg",
+      "images/auto/yskRi0C3kWMfDCaGMqwJ.jpg",
+      "images/auto/7WXs7iffTxeeEN7j3Xfk.jpg",
+      "images/auto/dxsXVh8G7H3RLkdRp9mA.jpg"
+    ]
+  },
+  {
+    "id": "cal-20261216-1230",
+    "type": "reel",
+    "scheduled_at": "2026-12-16T12:30:00Z",
+    "status": "pending",
+    "caption": "Tu veux le même rendu ? 👀\n\nAu programme : prompt maquillage / beauté.\n\nCommente BEAUTÉ et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
+    "rubrique": "S2 - Prompt maquillage / beauté",
+    "keyword": "BEAUTÉ",
+    "caption_fallback": "Tu veux le même rendu ? 👀\n\nAu programme : prompt maquillage / beauté.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
+    "cta_fallback": "Retrouve les prompts sur Calista",
+    "hook": "Tu veux le même rendu ?",
+    "cta": "Commente BEAUTÉ pour le prompt",
+    "slides": [
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789648737340-SHOOT%20ANNIVERSAIRE%20ENFANT.png?alt=media&token=0f9ca23e-6085-4d47-9509-81a74472c0aa",
+        "text": "Shoot anniversaire enfant"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1790202687706-1000428667.png?alt=media&token=5c9fe0aa-bee5-4d31-9d8e-9572e9f98366",
+        "text": "Jeune femme africaine"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1790584746772-1000435002.png?alt=media&token=3c9c18bd-7b73-4549-972b-f94bd0cdef3d",
+        "text": "Homme noir"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1794915984243-Couple%20au%20banc%20parmi%20les%20roses.png?alt=media&token=6541db14-4eb5-48fa-90c9-af52ec3bc737",
+        "text": "Couple"
+      }
+    ],
+    "source_ids": [
+      "ErSH0RFXuP1PvVYW7cXR",
+      "jg8W7lTiAEm0w4zXrV06",
+      "VArcxmECVEUCH5ecvroL",
+      "2LhRR8Tajeumhel0yyRr"
+    ]
+  },
+  {
+    "id": "cal-20261217-1830",
+    "type": "reel",
+    "scheduled_at": "2026-12-17T18:30:00Z",
+    "status": "pending",
+    "caption": "Laquelle te parle le plus ? 👀\n\nAu programme : variantes de carnations et looks.\n\nCommente LOOK et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
+    "rubrique": "S2 - Variantes de carnations et looks",
+    "keyword": "LOOK",
+    "caption_fallback": "Laquelle te parle le plus ? 👀\n\nAu programme : variantes de carnations et looks.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
+    "cta_fallback": "Retrouve les prompts sur Calista",
+    "hook": "Laquelle te parle le plus ?",
+    "cta": "Commente LOOK pour le prompt",
+    "slides": [
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789716716110-1000420068.png?alt=media&token=2cb841f2-6ffb-42fa-8c8f-b8dd9855a5a0",
+        "text": "Jeune africaine"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789717027694-1000420069.png?alt=media&token=3c320c5a-1abc-4f6b-9929-eddade48e9ba",
+        "text": "Jeune africaine"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1796819995786-Portrait%20glamour%20sous%20capuche%20rouge.png?alt=media&token=b1ffa3d6-2033-4707-a3b9-55af03a27fc6",
+        "text": "JFN"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1796418168007-Portrait%20%C3%A9ditorial%20aux%20volants%20sculpturaux.png?alt=media&token=8a8e2908-0071-4745-b090-fe72d38feef0",
+        "text": "JFN"
+      }
+    ],
+    "source_ids": [
+      "OfuYJzgdqGnmupUgJD6b",
+      "sHqkDzn7bxthaXoL6kUy",
+      "EIZT0xYJzVptqV94mVha",
+      "ZNj06xMgkEcIFiyBGO1D"
+    ]
+  },
+  {
+    "id": "cal-20261218-1900",
+    "type": "reel",
+    "scheduled_at": "2026-12-18T19:00:00Z",
+    "status": "pending",
+    "caption": "Ta marque peut faire ça aussi. 👀\n\nAu programme : visuel beauté pour une marque.\n\nCommente MARQUE et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
+    "rubrique": "S2 - Visuel beauté pour une marque",
+    "keyword": "MARQUE",
+    "caption_fallback": "Ta marque peut faire ça aussi. 👀\n\nAu programme : visuel beauté pour une marque.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
+    "cta_fallback": "Retrouve les prompts sur Calista",
+    "hook": "Ta marque peut faire ça aussi.",
+    "cta": "Commente MARQUE pour le prompt",
+    "slides": [
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789644278789-Marque%20de%20poudre%20de%20moringa.png?alt=media&token=c5c38e29-1ba6-485c-a668-2f6014547dee",
+        "text": "Marque de poudre de moringa bio"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789713411636-1000292670.png?alt=media&token=8c58818a-9e1c-4781-b46d-e859158b2c5f",
+        "text": "Marque de thé Mau tea"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789716006763-1000420053.png?alt=media&token=d02b1fe6-523a-4108-ba43-283f690a5224",
+        "text": "Marque d'ébénisterie"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1790183814417-IMAGE%20SAC.png?alt=media&token=85e761ad-2181-4eb8-b0bd-f1f076bfd2a1",
+        "text": "IMAGE SAC"
+      }
+    ],
+    "source_ids": [
+      "WGHLEfkehqho1bnlfTu7",
+      "r2GWkAMey1znQ0E6Uby1",
+      "PhA2x2P5pbXr2EQEILXS",
+      "mwhj9JPMJhiRiIhODQVi"
+    ]
+  },
+  {
+    "id": "cal-20261221-1230",
+    "type": "reel",
+    "scheduled_at": "2026-12-21T12:30:00Z",
+    "status": "pending",
+    "caption": "Ce look, tu valides ? 👀\n\nAu programme : shooting mode africain.\n\nCommente MODE et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
+    "rubrique": "S3 - Shooting mode africain",
+    "keyword": "MODE",
+    "caption_fallback": "Ce look, tu valides ? 👀\n\nAu programme : shooting mode africain.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
+    "cta_fallback": "Retrouve les prompts sur Calista",
+    "hook": "Ce look, tu valides ?",
+    "cta": "Commente MODE pour le prompt",
+    "slides": [
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789715373851-1000420043.png?alt=media&token=1fdf7079-8fb6-4b52-bfb0-630fb58d6048",
+        "text": "Jeune femme africaine"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1790026609464-1000425716.png?alt=media&token=521ff10f-5d58-49d1-8373-d08c2c4f6a90",
+        "text": "Jeune africaine"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1791470220882-Portrait%20botanique%20aux%20baies%20rouges.png?alt=media&token=3a329dcc-fff1-4f33-90e5-5047ca3f67c4",
+        "text": "Jeune femme africaine"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1791471075202-Portrait%20lounge%20r%C3%A9tro%20aux%20vinyles.png?alt=media&token=3e144b9c-4b4d-4319-8b92-0dd4645fb584",
+        "text": "Homme"
+      }
+    ],
+    "source_ids": [
+      "M0Oxb3O2NPE90OLsoYji",
+      "eg8zlB4FKaK26G3cK2Zc",
+      "C3nfNZbU7d7QWt4jeFBK",
+      "L0eIy6sRBqc41hN04hvW"
+    ]
   }
 ]
