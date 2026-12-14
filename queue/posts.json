@@ -791,14 +791,14 @@
     "id": "cal-20261214-1230",
     "type": "reel",
     "scheduled_at": "2026-12-14T12:30:00Z",
-    "status": "pending",
-    "caption": "Enfin, ça nous ressemble ! 👀\n\nAu programme : portrait beauté peau noire.\n\nCommente BEAUTÉ et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
+    "status": "published",
+    "caption": "Enfin, ça nous ressemble ! 👀\n\nAu programme : portrait beauté peau noire.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
     "rubrique": "S2 - Portrait beauté peau noire",
     "keyword": "BEAUTÉ",
     "caption_fallback": "Enfin, ça nous ressemble ! 👀\n\nAu programme : portrait beauté peau noire.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
     "cta_fallback": "Retrouve les prompts sur Calista",
     "hook": "Enfin, ça nous ressemble !",
-    "cta": "Commente BEAUTÉ pour le prompt",
+    "cta": "Retrouve les prompts sur Calista",
     "slides": [
       {
         "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789715006610-1000420042.png?alt=media&token=a0e722cd-a935-4183-9bac-2c86e0ba74f3",
@@ -822,7 +822,11 @@
       "1fXGgkuuh0DOR2qlD1F7",
       "GDJCituWliJejMEoGQwC",
       "TPrp1vr45jelLQ3kkYZo"
-    ]
+    ],
+    "keyword_active": false,
+    "video_url": "https://cdn.jsdelivr.net/gh/kadymauryne/calista-content@9ff7f8995a3034154caf11ec89e05f7a97c53036/videos/cal-20261214-1230.mp4",
+    "ig_media_id": "18651309481014982",
+    "published_at": "2026-12-14T12:32:02+00:00"
   },
   {
     "id": "cal-20261215-1830",
