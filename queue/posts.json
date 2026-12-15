@@ -832,7 +832,7 @@
     "id": "cal-20261215-1830",
     "type": "carousel",
     "scheduled_at": "2026-12-15T18:30:00Z",
-    "status": "pending",
+    "status": "published",
     "caption": "Garde ces idées sous la main. 💄\n\n5 idées de prompts beauté à tester :\n1. Un gros plan avec un teint lumineux\n2. Un maquillage graphique et coloré\n3. Un portrait beauté éditorial, fond uni\n4. Une peau soignée, rendu skincare\n5. Un look glossy, lumière douce\n\nEnregistre pour plus tard. 🔖\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
     "rubrique": "S2 - Idées de prompts beauté",
     "source_ids": [
@@ -848,7 +848,9 @@
       "images/auto/yskRi0C3kWMfDCaGMqwJ.jpg",
       "images/auto/7WXs7iffTxeeEN7j3Xfk.jpg",
       "images/auto/dxsXVh8G7H3RLkdRp9mA.jpg"
-    ]
+    ],
+    "ig_media_id": "18174110989475252",
+    "published_at": "2026-12-15T18:31:11+00:00"
   },
   {
     "id": "cal-20261216-1230",
