@@ -856,14 +856,14 @@
     "id": "cal-20261216-1230",
     "type": "reel",
     "scheduled_at": "2026-12-16T12:30:00Z",
-    "status": "pending",
-    "caption": "Tu veux le même rendu ? 👀\n\nAu programme : prompt maquillage / beauté.\n\nCommente BEAUTÉ et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
+    "status": "published",
+    "caption": "Tu veux le même rendu ? 👀\n\nAu programme : prompt maquillage / beauté.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
     "rubrique": "S2 - Prompt maquillage / beauté",
     "keyword": "BEAUTÉ",
     "caption_fallback": "Tu veux le même rendu ? 👀\n\nAu programme : prompt maquillage / beauté.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
     "cta_fallback": "Retrouve les prompts sur Calista",
     "hook": "Tu veux le même rendu ?",
-    "cta": "Commente BEAUTÉ pour le prompt",
+    "cta": "Retrouve les prompts sur Calista",
     "slides": [
       {
         "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789648737340-SHOOT%20ANNIVERSAIRE%20ENFANT.png?alt=media&token=0f9ca23e-6085-4d47-9509-81a74472c0aa",
@@ -887,7 +887,11 @@
       "jg8W7lTiAEm0w4zXrV06",
       "VArcxmECVEUCH5ecvroL",
       "2LhRR8Tajeumhel0yyRr"
-    ]
+    ],
+    "keyword_active": false,
+    "video_url": "https://cdn.jsdelivr.net/gh/kadymauryne/calista-content@bff3e12cb530b3905704155350d52f107eedc182/videos/cal-20261216-1230.mp4",
+    "ig_media_id": "18112976051245789",
+    "published_at": "2026-12-16T12:31:37+00:00"
   },
   {
     "id": "cal-20261217-1830",
