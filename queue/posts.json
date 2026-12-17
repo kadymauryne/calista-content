@@ -897,14 +897,14 @@
     "id": "cal-20261217-1830",
     "type": "reel",
     "scheduled_at": "2026-12-17T18:30:00Z",
-    "status": "pending",
-    "caption": "Laquelle te parle le plus ? 👀\n\nAu programme : variantes de carnations et looks.\n\nCommente LOOK et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
+    "status": "published",
+    "caption": "Laquelle te parle le plus ? 👀\n\nAu programme : variantes de carnations et looks.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
     "rubrique": "S2 - Variantes de carnations et looks",
     "keyword": "LOOK",
     "caption_fallback": "Laquelle te parle le plus ? 👀\n\nAu programme : variantes de carnations et looks.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
     "cta_fallback": "Retrouve les prompts sur Calista",
     "hook": "Laquelle te parle le plus ?",
-    "cta": "Commente LOOK pour le prompt",
+    "cta": "Retrouve les prompts sur Calista",
     "slides": [
       {
         "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789716716110-1000420068.png?alt=media&token=2cb841f2-6ffb-42fa-8c8f-b8dd9855a5a0",
@@ -928,7 +928,11 @@
       "sHqkDzn7bxthaXoL6kUy",
       "EIZT0xYJzVptqV94mVha",
       "ZNj06xMgkEcIFiyBGO1D"
-    ]
+    ],
+    "keyword_active": false,
+    "video_url": "https://cdn.jsdelivr.net/gh/kadymauryne/calista-content@cd86a49c76da21949e817569d16d55c88a0becaa/videos/cal-20261217-1830.mp4",
+    "ig_media_id": "18027594020952030",
+    "published_at": "2026-12-17T18:31:30+00:00"
   },
   {
     "id": "cal-20261218-1900",
