@@ -938,14 +938,14 @@
     "id": "cal-20261218-1900",
     "type": "reel",
     "scheduled_at": "2026-12-18T19:00:00Z",
-    "status": "pending",
-    "caption": "Ta marque peut faire ça aussi. 👀\n\nAu programme : visuel beauté pour une marque.\n\nCommente MARQUE et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
+    "status": "published",
+    "caption": "Ta marque peut faire ça aussi. 👀\n\nAu programme : visuel beauté pour une marque.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
     "rubrique": "S2 - Visuel beauté pour une marque",
     "keyword": "MARQUE",
     "caption_fallback": "Ta marque peut faire ça aussi. 👀\n\nAu programme : visuel beauté pour une marque.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
     "cta_fallback": "Retrouve les prompts sur Calista",
     "hook": "Ta marque peut faire ça aussi.",
-    "cta": "Commente MARQUE pour le prompt",
+    "cta": "Retrouve les prompts sur Calista",
     "slides": [
       {
         "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789644278789-Marque%20de%20poudre%20de%20moringa.png?alt=media&token=c5c38e29-1ba6-485c-a668-2f6014547dee",
@@ -969,7 +969,11 @@
       "r2GWkAMey1znQ0E6Uby1",
       "PhA2x2P5pbXr2EQEILXS",
       "mwhj9JPMJhiRiIhODQVi"
-    ]
+    ],
+    "keyword_active": false,
+    "video_url": "https://cdn.jsdelivr.net/gh/kadymauryne/calista-content@282e03d1b9d9afbfc6f0cbb395cad16b05fa2519/videos/cal-20261218-1900.mp4",
+    "ig_media_id": "18086057474726512",
+    "published_at": "2026-12-18T19:01:57+00:00"
   },
   {
     "id": "cal-20261221-1230",
