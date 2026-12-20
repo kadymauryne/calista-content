@@ -1011,5 +1011,138 @@
       "C3nfNZbU7d7QWt4jeFBK",
       "L0eIy6sRBqc41hN04hvW"
     ]
+  },
+  {
+    "id": "cal-20261222-1830",
+    "type": "carousel",
+    "scheduled_at": "2026-12-22T18:30:00Z",
+    "status": "pending",
+    "caption": "Besoin d'idées ? Tiens ! 📸\n\n5 shootings à créer avec l'IA :\n1. Une tenue wax revisitée, décor urbain\n2. Un shooting golden hour en extérieur\n3. Un shooting studio sur fond coloré\n4. Un éditorial en noir et blanc\n5. Un style traditionnel version contemporaine\n\nEnregistre ce post pour ta prochaine idée. 🔖\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
+    "rubrique": "S3 - 5 idées de shootings à créer avec l'IA",
+    "source_ids": [
+      "xHGudRwge3fPQaBhbyr7",
+      "HdHBX6u7RymLEehXtOh6",
+      "eSHa1tS0FOb6M2hpPDml",
+      "ZSA84rBBsXTBPomd9C0E",
+      "E9ezX3xfuGTlrO5lwHFr"
+    ],
+    "images": [
+      "images/auto/xHGudRwge3fPQaBhbyr7.jpg",
+      "images/auto/HdHBX6u7RymLEehXtOh6.jpg",
+      "images/auto/eSHa1tS0FOb6M2hpPDml.jpg",
+      "images/auto/ZSA84rBBsXTBPomd9C0E.jpg",
+      "images/auto/E9ezX3xfuGTlrO5lwHFr.jpg"
+    ]
+  },
+  {
+    "id": "cal-20261223-1230",
+    "type": "reel",
+    "scheduled_at": "2026-12-23T12:30:00Z",
+    "status": "pending",
+    "caption": "Commente MODE, je t'envoie ça. 👀\n\nAu programme : prompt mode offert.\n\nCommente MODE et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
+    "rubrique": "S3 - Prompt mode offert",
+    "keyword": "MODE",
+    "caption_fallback": "Commente MODE, je t'envoie ça. 👀\n\nAu programme : prompt mode offert.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
+    "cta_fallback": "Retrouve les prompts sur Calista",
+    "hook": "Commente MODE, je t'envoie ça.",
+    "cta": "Commente MODE pour le prompt",
+    "slides": [
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789649391081-Jeune%20fille%20africaine%204.png?alt=media&token=c7e6e596-0f66-4085-9bbf-add9e0547331",
+        "text": "Jeune fille"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1796417599109-%C3%89l%C3%A9gance%20africaine%20en%20motifs%20%C3%A9clatants.png?alt=media&token=6c0eac1b-c6c6-413d-97e3-b79d91030ffc",
+        "text": "JFN"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789751151511-1000420878.png?alt=media&token=ba57d2bd-8012-4eb0-95c3-0ec4c909878a",
+        "text": "Jeune femme africaine"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789749300429-1000420834.png?alt=media&token=76877d64-fda3-42d9-9f86-015b133a8556",
+        "text": "Jeune femme africaine"
+      }
+    ],
+    "source_ids": [
+      "X9ieqARqtJDFfESYXz8P",
+      "8mo6l8HEvTtt9Kk3IMmG",
+      "YyZSYT4QwBaG5Q8i00MB",
+      "wXEQO7FaJpJmSOXCCIzc"
+    ]
+  },
+  {
+    "id": "cal-20261225-1900",
+    "type": "reel",
+    "scheduled_at": "2026-12-25T19:00:00Z",
+    "status": "pending",
+    "caption": "Même une petite boutique peut briller. 👀\n\nAu programme : campagne pour une boutique.\n\nCommente BOUTIQUE et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
+    "rubrique": "S3 - Campagne pour une boutique",
+    "keyword": "BOUTIQUE",
+    "caption_fallback": "Même une petite boutique peut briller. 👀\n\nAu programme : campagne pour une boutique.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
+    "cta_fallback": "Retrouve les prompts sur Calista",
+    "hook": "Même une petite boutique peut briller.",
+    "cta": "Commente BOUTIQUE pour le prompt",
+    "slides": [
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1794608015077-1000502688.png?alt=media&token=8f3fcb9f-05c9-40ea-94dc-d94315cb527f",
+        "text": "Pub huile de cheveux"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1796820091823-Portraits%20sculpt%C3%A9s%20en%20forme%20partag%C3%A9e.png?alt=media&token=97dc25aa-b245-48fa-bd54-0434556f9eee",
+        "text": "AFFICHE FILM"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789808137177-1000421607.png?alt=media&token=b7a9b05c-9b85-4e18-9dde-eab55f8b7698",
+        "text": "Pub marque Epices"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1796818137043-Miel%20Korhogo%2C%20tr%C3%A9sor%20naturel%20de%20la%20ruche.png?alt=media&token=da0e97e5-48c6-4c05-aeb6-0d0585b44513",
+        "text": "Pub miel"
+      }
+    ],
+    "source_ids": [
+      "N3jIAhcSEpTEe89RxIYD",
+      "hediaPJPASASaVqxgxNw",
+      "9nscDYrtcJ9MWOx9Ud0D",
+      "vNyMQmMPilsNZhTr4TTj"
+    ]
+  },
+  {
+    "id": "cal-20261226-1100",
+    "type": "reel",
+    "scheduled_at": "2026-12-26T11:00:00Z",
+    "status": "pending",
+    "caption": "À toi de jouer maintenant ! 👀\n\nDéfi Calista : réinventer un look. Partage ton résultat en Story avec #DefiCalista et identifie Calista. 🔥\n\nCommente DÉFI et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
+    "rubrique": "S3 - Défi : réinventer un look",
+    "keyword": "DÉFI",
+    "caption_fallback": "À toi de jouer maintenant ! 👀\n\nDéfi Calista : réinventer un look. Partage ton résultat en Story avec #DefiCalista et identifie Calista. 🔥\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
+    "cta_fallback": "Retrouve les prompts sur Calista",
+    "hook": "À toi de jouer maintenant !",
+    "cta": "Commente DÉFI pour le prompt",
+    "slides": [
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789649892312-Baddie%202.png?alt=media&token=b566828c-1240-4df5-8a4f-04437be0aa3a",
+        "text": "Baddie"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789650061426-Baddie%203.png?alt=media&token=c6756d8a-316e-4420-9f56-3e77f7d6fe71",
+        "text": "Baddie"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1790583947719-1000434942.png?alt=media&token=dd20c199-54e4-41d7-9863-9bd52106156a",
+        "text": "Baddie"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789806415095-1000421594.png?alt=media&token=3c842608-fb9e-4b4a-97cc-e15404df85c0",
+        "text": "Baddie"
+      }
+    ],
+    "source_ids": [
+      "0ftNK2FAFmvwjiaSqVyF",
+      "tFy3QJqNna2hs52RSsCB",
+      "aQ8ltC1vMm0tpvjkStel",
+      "a2njTlaaNljboxDh2tn5"
+    ]
   }
 ]
