@@ -979,14 +979,14 @@
     "id": "cal-20261221-1230",
     "type": "reel",
     "scheduled_at": "2026-12-21T12:30:00Z",
-    "status": "pending",
-    "caption": "Ce look, tu valides ? 👀\n\nAu programme : shooting mode africain.\n\nCommente MODE et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
+    "status": "published",
+    "caption": "Ce look, tu valides ? 👀\n\nAu programme : shooting mode africain.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
     "rubrique": "S3 - Shooting mode africain",
     "keyword": "MODE",
     "caption_fallback": "Ce look, tu valides ? 👀\n\nAu programme : shooting mode africain.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
     "cta_fallback": "Retrouve les prompts sur Calista",
     "hook": "Ce look, tu valides ?",
-    "cta": "Commente MODE pour le prompt",
+    "cta": "Retrouve les prompts sur Calista",
     "slides": [
       {
         "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789715373851-1000420043.png?alt=media&token=1fdf7079-8fb6-4b52-bfb0-630fb58d6048",
@@ -1010,7 +1010,11 @@
       "eg8zlB4FKaK26G3cK2Zc",
       "C3nfNZbU7d7QWt4jeFBK",
       "L0eIy6sRBqc41hN04hvW"
-    ]
+    ],
+    "keyword_active": false,
+    "video_url": "https://cdn.jsdelivr.net/gh/kadymauryne/calista-content@f19d69c520abe876988c76d546c2dd4b6c863d17/videos/cal-20261221-1230.mp4",
+    "ig_media_id": "18105967397388013",
+    "published_at": "2026-12-21T12:32:14+00:00"
   },
   {
     "id": "cal-20261222-1830",
