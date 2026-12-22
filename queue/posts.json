@@ -1020,7 +1020,7 @@
     "id": "cal-20261222-1830",
     "type": "carousel",
     "scheduled_at": "2026-12-22T18:30:00Z",
-    "status": "pending",
+    "status": "published",
     "caption": "Besoin d'idées ? Tiens ! 📸\n\n5 shootings à créer avec l'IA :\n1. Une tenue wax revisitée, décor urbain\n2. Un shooting golden hour en extérieur\n3. Un shooting studio sur fond coloré\n4. Un éditorial en noir et blanc\n5. Un style traditionnel version contemporaine\n\nEnregistre ce post pour ta prochaine idée. 🔖\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
     "rubrique": "S3 - 5 idées de shootings à créer avec l'IA",
     "source_ids": [
@@ -1036,7 +1036,9 @@
       "images/auto/eSHa1tS0FOb6M2hpPDml.jpg",
       "images/auto/ZSA84rBBsXTBPomd9C0E.jpg",
       "images/auto/E9ezX3xfuGTlrO5lwHFr.jpg"
-    ]
+    ],
+    "ig_media_id": "18114531805921456",
+    "published_at": "2026-12-22T18:41:09+00:00"
   },
   {
     "id": "cal-20261223-1230",
