@@ -1044,14 +1044,14 @@
     "id": "cal-20261223-1230",
     "type": "reel",
     "scheduled_at": "2026-12-23T12:30:00Z",
-    "status": "pending",
-    "caption": "Commente MODE, je t'envoie ça. 👀\n\nAu programme : prompt mode offert.\n\nCommente MODE et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
+    "status": "published",
+    "caption": "Commente MODE, je t'envoie ça. 👀\n\nAu programme : prompt mode offert.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
     "rubrique": "S3 - Prompt mode offert",
     "keyword": "MODE",
     "caption_fallback": "Commente MODE, je t'envoie ça. 👀\n\nAu programme : prompt mode offert.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
     "cta_fallback": "Retrouve les prompts sur Calista",
     "hook": "Commente MODE, je t'envoie ça.",
-    "cta": "Commente MODE pour le prompt",
+    "cta": "Retrouve les prompts sur Calista",
     "slides": [
       {
         "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789649391081-Jeune%20fille%20africaine%204.png?alt=media&token=c7e6e596-0f66-4085-9bbf-add9e0547331",
@@ -1075,7 +1075,11 @@
       "8mo6l8HEvTtt9Kk3IMmG",
       "YyZSYT4QwBaG5Q8i00MB",
       "wXEQO7FaJpJmSOXCCIzc"
-    ]
+    ],
+    "keyword_active": false,
+    "video_url": "https://cdn.jsdelivr.net/gh/kadymauryne/calista-content@2bc34870c307c613645d6b86c1564e0ec96499e8/videos/cal-20261223-1230.mp4",
+    "ig_media_id": "18424661458087164",
+    "published_at": "2026-12-23T12:31:55+00:00"
   },
   {
     "id": "cal-20261225-1900",
