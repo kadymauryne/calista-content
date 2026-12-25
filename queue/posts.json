@@ -1085,14 +1085,14 @@
     "id": "cal-20261225-1900",
     "type": "reel",
     "scheduled_at": "2026-12-25T19:00:00Z",
-    "status": "pending",
-    "caption": "Même une petite boutique peut briller. 👀\n\nAu programme : campagne pour une boutique.\n\nCommente BOUTIQUE et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
+    "status": "published",
+    "caption": "Même une petite boutique peut briller. 👀\n\nAu programme : campagne pour une boutique.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
     "rubrique": "S3 - Campagne pour une boutique",
     "keyword": "BOUTIQUE",
     "caption_fallback": "Même une petite boutique peut briller. 👀\n\nAu programme : campagne pour une boutique.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
     "cta_fallback": "Retrouve les prompts sur Calista",
     "hook": "Même une petite boutique peut briller.",
-    "cta": "Commente BOUTIQUE pour le prompt",
+    "cta": "Retrouve les prompts sur Calista",
     "slides": [
       {
         "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1794608015077-1000502688.png?alt=media&token=8f3fcb9f-05c9-40ea-94dc-d94315cb527f",
@@ -1116,7 +1116,11 @@
       "hediaPJPASASaVqxgxNw",
       "9nscDYrtcJ9MWOx9Ud0D",
       "vNyMQmMPilsNZhTr4TTj"
-    ]
+    ],
+    "keyword_active": false,
+    "video_url": "https://cdn.jsdelivr.net/gh/kadymauryne/calista-content@25349c3b37819087b3616985f092dbdc26995481/videos/cal-20261225-1900.mp4",
+    "ig_media_id": "17923619199517301",
+    "published_at": "2026-12-25T19:02:40+00:00"
   },
   {
     "id": "cal-20261226-1100",
