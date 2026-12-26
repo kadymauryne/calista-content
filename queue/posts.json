@@ -1126,14 +1126,14 @@
     "id": "cal-20261226-1100",
     "type": "reel",
     "scheduled_at": "2026-12-26T11:00:00Z",
-    "status": "pending",
-    "caption": "À toi de jouer maintenant ! 👀\n\nDéfi Calista : réinventer un look. Partage ton résultat en Story avec #DefiCalista et identifie Calista. 🔥\n\nCommente DÉFI et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
+    "status": "published",
+    "caption": "À toi de jouer maintenant ! 👀\n\nDéfi Calista : réinventer un look. Partage ton résultat en Story avec #DefiCalista et identifie Calista. 🔥\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
     "rubrique": "S3 - Défi : réinventer un look",
     "keyword": "DÉFI",
     "caption_fallback": "À toi de jouer maintenant ! 👀\n\nDéfi Calista : réinventer un look. Partage ton résultat en Story avec #DefiCalista et identifie Calista. 🔥\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #ArtIA #CreativiteAfricaine #DesignAfricain #CreateurDeContenu",
     "cta_fallback": "Retrouve les prompts sur Calista",
     "hook": "À toi de jouer maintenant !",
-    "cta": "Commente DÉFI pour le prompt",
+    "cta": "Retrouve les prompts sur Calista",
     "slides": [
       {
         "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789649892312-Baddie%202.png?alt=media&token=b566828c-1240-4df5-8a4f-04437be0aa3a",
@@ -1157,6 +1157,10 @@
       "tFy3QJqNna2hs52RSsCB",
       "aQ8ltC1vMm0tpvjkStel",
       "a2njTlaaNljboxDh2tn5"
-    ]
+    ],
+    "keyword_active": false,
+    "video_url": "https://cdn.jsdelivr.net/gh/kadymauryne/calista-content@55d173701d86ff48b9911ea3af1247e13fdaf523/videos/cal-20261226-1100.mp4",
+    "ig_media_id": "18124780112082555",
+    "published_at": "2026-12-26T11:01:48+00:00"
   }
 ]
