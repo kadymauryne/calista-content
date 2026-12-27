@@ -1162,5 +1162,175 @@
     "video_url": "https://cdn.jsdelivr.net/gh/kadymauryne/calista-content@55d173701d86ff48b9911ea3af1247e13fdaf523/videos/cal-20261226-1100.mp4",
     "ig_media_id": "18124780112082555",
     "published_at": "2026-12-26T11:01:48+00:00"
+  },
+  {
+    "id": "cal-20261228-1230",
+    "type": "reel",
+    "scheduled_at": "2026-12-28T12:30:00Z",
+    "status": "pending",
+    "caption": "On dirait une vraie pub, non ? 👀\n\nAu programme : produit transformé en pub premium.\n\nCommente PUB et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
+    "rubrique": "S4 - Produit transformé en pub premium",
+    "keyword": "PUB",
+    "caption_fallback": "On dirait une vraie pub, non ? 👀\n\nAu programme : produit transformé en pub premium.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
+    "cta_fallback": "Retrouve les prompts sur Calista",
+    "hook": "On dirait une vraie pub, non ?",
+    "cta": "Commente PUB pour le prompt",
+    "slides": [
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1790954086373-R%C3%A9v%C3%A9lez%20votre%20%C3%A9clat%20au%20lait%20de%20coton.png?alt=media&token=c3f799c9-2634-44a0-81b0-3b4fc96db920",
+        "text": "Pub lait de corps"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789719470073-1000420116.png?alt=media&token=0cce5a66-16ac-49fc-8c6b-1c2ebaa7dd09",
+        "text": "Pub complément alimentaire"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789662940271-PUB%20sneaker.png?alt=media&token=52f1ed5f-8c3a-4489-81e4-3f6723f2b92f",
+        "text": "Pub sneaker"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789656434186-Pub%20brume%20visage.png?alt=media&token=f2ba34a9-9c4c-4773-8d1c-aba55a4331bf",
+        "text": "Pub brume visage"
+      }
+    ],
+    "source_ids": [
+      "P0YemJhxzG2d6qShgfRZ",
+      "l5fNFyVoetj1kxOf94o5",
+      "oB28bLA73rm4YW64eM31",
+      "d5ZxD0Uc85SQPDlsoRre"
+    ]
+  },
+  {
+    "id": "cal-20261229-1830",
+    "type": "carousel",
+    "scheduled_at": "2026-12-29T18:30:00Z",
+    "status": "pending",
+    "caption": "Évite ces 3 erreurs. ⚠️\n\n1. Ne pas décrire le produit : matière, forme, couleur\n2. Oublier le décor et la lumière\n3. Demander trop d'éléments à la fois\n\nUn prompt produit réussi est précis et simple. Enregistre ce post. 🔖\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
+    "rubrique": "S4 - 3 erreurs dans les prompts produit",
+    "source_ids": [
+      "8PNRUUp9l80pmMFR9AiW",
+      "MlkYud33lzHpq0b4QyqG",
+      "04Zw2zeGw2x4LpWSP0CG",
+      "sl4VV4LpLQrElmOQUOH7",
+      "ki1xKnTnh3OzHJ9t80un"
+    ],
+    "images": [
+      "images/auto/8PNRUUp9l80pmMFR9AiW.jpg",
+      "images/auto/MlkYud33lzHpq0b4QyqG.jpg",
+      "images/auto/04Zw2zeGw2x4LpWSP0CG.jpg",
+      "images/auto/sl4VV4LpLQrElmOQUOH7.jpg",
+      "images/auto/ki1xKnTnh3OzHJ9t80un.jpg"
+    ]
+  },
+  {
+    "id": "cal-20261230-1230",
+    "type": "reel",
+    "scheduled_at": "2026-12-30T12:30:00Z",
+    "status": "pending",
+    "caption": "Tu veux faire pareil ? 👀\n\nAu programme : prompt publicité produit.\n\nCommente PUB et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
+    "rubrique": "S4 - Prompt publicité produit",
+    "keyword": "PUB",
+    "caption_fallback": "Tu veux faire pareil ? 👀\n\nAu programme : prompt publicité produit.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
+    "cta_fallback": "Retrouve les prompts sur Calista",
+    "hook": "Tu veux faire pareil ?",
+    "cta": "Commente PUB pour le prompt",
+    "slides": [
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789656434186-Pub%20brume%20visage.png?alt=media&token=f2ba34a9-9c4c-4773-8d1c-aba55a4331bf",
+        "text": "Pub brume visage"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789662940271-PUB%20sneaker.png?alt=media&token=52f1ed5f-8c3a-4489-81e4-3f6723f2b92f",
+        "text": "Pub sneaker"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1794607370301-1000502682.png?alt=media&token=2daf480c-b0cd-427c-93ee-052669e45382",
+        "text": "Pub crème solaire"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789639072327-BAIN%20DE%20MINUIT.png?alt=media&token=a6887a21-fbb4-4736-9847-e6a3a2b98f0c",
+        "text": "Pub gel douche luxe"
+      }
+    ],
+    "source_ids": [
+      "d5ZxD0Uc85SQPDlsoRre",
+      "oB28bLA73rm4YW64eM31",
+      "4s7gGLtJJLRGg6sW4D09",
+      "sl4VV4LpLQrElmOQUOH7"
+    ]
+  },
+  {
+    "id": "cal-20270101-1900",
+    "type": "reel",
+    "scheduled_at": "2027-01-01T19:00:00Z",
+    "status": "pending",
+    "caption": "Un produit, trois ambiances ! 👀\n\nAu programme : un produit, 3 univers publicitaires.\n\nCommente PRODUIT et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
+    "rubrique": "S4 - Un produit, 3 univers publicitaires",
+    "keyword": "PRODUIT",
+    "caption_fallback": "Un produit, trois ambiances ! 👀\n\nAu programme : un produit, 3 univers publicitaires.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
+    "cta_fallback": "Retrouve les prompts sur Calista",
+    "hook": "Un produit, trois ambiances !",
+    "cta": "Commente PRODUIT pour le prompt",
+    "slides": [
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789988528885-1000424758.png?alt=media&token=04d091b2-ff5a-4e56-9742-63437fa74096",
+        "text": "Pub Restaurant"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789713697023-1000299958.png?alt=media&token=90742e29-fe6a-47ed-8fab-0349112fb3d5",
+        "text": "Pub marque de thé"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1790334507913-1000431117.png?alt=media&token=91289cee-c06d-45cd-a01a-18659334e371",
+        "text": "Pub glace"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789652815015-LAIT%20DE%20CORPS.png?alt=media&token=393a36d7-eaec-4de2-ba60-6128fa32adf6",
+        "text": "Lait de corps"
+      }
+    ],
+    "source_ids": [
+      "aERCvqwr4D0eHsppt4qv",
+      "TdbLGZPHjq26UxewBjOe",
+      "4seJyceosF6iY3C9YBxF",
+      "KVvyaXF8HKT5VQcODmCe"
+    ]
+  },
+  {
+    "id": "cal-20270102-1100",
+    "type": "reel",
+    "scheduled_at": "2027-01-02T11:00:00Z",
+    "status": "pending",
+    "caption": "Un rendu pro, sans studio ! 👀\n\nAu programme : avant / après packshot.\n\nCommente AVANT et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
+    "rubrique": "S4 - Avant / après packshot",
+    "keyword": "AVANT",
+    "caption_fallback": "Un rendu pro, sans studio ! 👀\n\nAu programme : avant / après packshot.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
+    "cta_fallback": "Retrouve les prompts sur Calista",
+    "hook": "Un rendu pro, sans studio !",
+    "cta": "Commente AVANT pour le prompt",
+    "slides": [
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789720175666-1000420138.png?alt=media&token=8ab4b1cd-6e1a-4688-93e6-5cfe50559aef",
+        "text": "Pub jus"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789714073831-1000297523.png?alt=media&token=18cbe101-2aa8-4808-b16f-249ac59122df",
+        "text": "Pub Marque de thé"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789655055096-PUB%20CREME%20KARIOR.png?alt=media&token=a10ea98d-bad7-4695-9a47-4163f1073292",
+        "text": "Pub crème KARIOR"
+      },
+      {
+        "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789718979241-1000420097.png?alt=media&token=9a0cde35-9e93-442f-a139-6b3d0a737285",
+        "text": "Pub sérum visage"
+      }
+    ],
+    "source_ids": [
+      "MQGpdMv7IZcbL1frMXVB",
+      "PUj9f2Itni9Om7xoJjMf",
+      "PnPrArXPFuxC4GBCV6bA",
+      "y9bsEJEdCsBEUqkt1Aj9"
+    ]
   }
 ]
