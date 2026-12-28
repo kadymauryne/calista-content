@@ -1167,14 +1167,14 @@
     "id": "cal-20261228-1230",
     "type": "reel",
     "scheduled_at": "2026-12-28T12:30:00Z",
-    "status": "pending",
-    "caption": "On dirait une vraie pub, non ? 👀\n\nAu programme : produit transformé en pub premium.\n\nCommente PUB et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
+    "status": "published",
+    "caption": "On dirait une vraie pub, non ? 👀\n\nAu programme : produit transformé en pub premium.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
     "rubrique": "S4 - Produit transformé en pub premium",
     "keyword": "PUB",
     "caption_fallback": "On dirait une vraie pub, non ? 👀\n\nAu programme : produit transformé en pub premium.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
     "cta_fallback": "Retrouve les prompts sur Calista",
     "hook": "On dirait une vraie pub, non ?",
-    "cta": "Commente PUB pour le prompt",
+    "cta": "Retrouve les prompts sur Calista",
     "slides": [
       {
         "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1790954086373-R%C3%A9v%C3%A9lez%20votre%20%C3%A9clat%20au%20lait%20de%20coton.png?alt=media&token=c3f799c9-2634-44a0-81b0-3b4fc96db920",
@@ -1198,7 +1198,11 @@
       "l5fNFyVoetj1kxOf94o5",
       "oB28bLA73rm4YW64eM31",
       "d5ZxD0Uc85SQPDlsoRre"
-    ]
+    ],
+    "keyword_active": false,
+    "video_url": "https://cdn.jsdelivr.net/gh/kadymauryne/calista-content@27559da797ee0675fc9dbba07335a2ba94c8db32/videos/cal-20261228-1230.mp4",
+    "ig_media_id": "17974408029229508",
+    "published_at": "2026-12-28T12:31:48+00:00"
   },
   {
     "id": "cal-20261229-1830",
