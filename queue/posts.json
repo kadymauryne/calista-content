@@ -1208,7 +1208,7 @@
     "id": "cal-20261229-1830",
     "type": "carousel",
     "scheduled_at": "2026-12-29T18:30:00Z",
-    "status": "pending",
+    "status": "published",
     "caption": "Évite ces 3 erreurs. ⚠️\n\n1. Ne pas décrire le produit : matière, forme, couleur\n2. Oublier le décor et la lumière\n3. Demander trop d'éléments à la fois\n\nUn prompt produit réussi est précis et simple. Enregistre ce post. 🔖\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
     "rubrique": "S4 - 3 erreurs dans les prompts produit",
     "source_ids": [
@@ -1224,7 +1224,9 @@
       "images/auto/04Zw2zeGw2x4LpWSP0CG.jpg",
       "images/auto/sl4VV4LpLQrElmOQUOH7.jpg",
       "images/auto/ki1xKnTnh3OzHJ9t80un.jpg"
-    ]
+    ],
+    "ig_media_id": "18115347752322539",
+    "published_at": "2026-12-29T18:31:07+00:00"
   },
   {
     "id": "cal-20261230-1230",
