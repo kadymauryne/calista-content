@@ -1232,14 +1232,14 @@
     "id": "cal-20261230-1230",
     "type": "reel",
     "scheduled_at": "2026-12-30T12:30:00Z",
-    "status": "pending",
-    "caption": "Tu veux faire pareil ? 👀\n\nAu programme : prompt publicité produit.\n\nCommente PUB et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
+    "status": "published",
+    "caption": "Tu veux faire pareil ? 👀\n\nAu programme : prompt publicité produit.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
     "rubrique": "S4 - Prompt publicité produit",
     "keyword": "PUB",
     "caption_fallback": "Tu veux faire pareil ? 👀\n\nAu programme : prompt publicité produit.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
     "cta_fallback": "Retrouve les prompts sur Calista",
     "hook": "Tu veux faire pareil ?",
-    "cta": "Commente PUB pour le prompt",
+    "cta": "Retrouve les prompts sur Calista",
     "slides": [
       {
         "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789656434186-Pub%20brume%20visage.png?alt=media&token=f2ba34a9-9c4c-4773-8d1c-aba55a4331bf",
@@ -1263,7 +1263,11 @@
       "oB28bLA73rm4YW64eM31",
       "4s7gGLtJJLRGg6sW4D09",
       "sl4VV4LpLQrElmOQUOH7"
-    ]
+    ],
+    "keyword_active": false,
+    "video_url": "https://cdn.jsdelivr.net/gh/kadymauryne/calista-content@3542996cc62794e4dce47d370e95f9dbad64531e/videos/cal-20261230-1230.mp4",
+    "ig_media_id": "18044686250895722",
+    "published_at": "2026-12-30T12:31:33+00:00"
   },
   {
     "id": "cal-20270101-1900",
