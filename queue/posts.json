@@ -1273,14 +1273,14 @@
     "id": "cal-20270101-1900",
     "type": "reel",
     "scheduled_at": "2027-01-01T19:00:00Z",
-    "status": "pending",
-    "caption": "Un produit, trois ambiances ! 👀\n\nAu programme : un produit, 3 univers publicitaires.\n\nCommente PRODUIT et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
+    "status": "published",
+    "caption": "Un produit, trois ambiances ! 👀\n\nAu programme : un produit, 3 univers publicitaires.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
     "rubrique": "S4 - Un produit, 3 univers publicitaires",
     "keyword": "PRODUIT",
     "caption_fallback": "Un produit, trois ambiances ! 👀\n\nAu programme : un produit, 3 univers publicitaires.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #EntrepreneuriatAfricain #MarketingDigital #IAAfrique #PromptIA",
     "cta_fallback": "Retrouve les prompts sur Calista",
     "hook": "Un produit, trois ambiances !",
-    "cta": "Commente PRODUIT pour le prompt",
+    "cta": "Retrouve les prompts sur Calista",
     "slides": [
       {
         "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789988528885-1000424758.png?alt=media&token=04d091b2-ff5a-4e56-9742-63437fa74096",
@@ -1304,7 +1304,11 @@
       "TdbLGZPHjq26UxewBjOe",
       "4seJyceosF6iY3C9YBxF",
       "KVvyaXF8HKT5VQcODmCe"
-    ]
+    ],
+    "keyword_active": false,
+    "video_url": "https://cdn.jsdelivr.net/gh/kadymauryne/calista-content@4ef43a928e61c8ef7dd6043327c3de994c45b5e0/videos/cal-20270101-1900.mp4",
+    "ig_media_id": "18044452703903689",
+    "published_at": "2027-01-01T19:01:29+00:00"
   },
   {
     "id": "cal-20270102-1100",
