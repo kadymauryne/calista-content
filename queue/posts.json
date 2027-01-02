@@ -1314,14 +1314,14 @@
     "id": "cal-20270102-1100",
     "type": "reel",
     "scheduled_at": "2027-01-02T11:00:00Z",
-    "status": "pending",
-    "caption": "Un rendu pro, sans studio ! 👀\n\nAu programme : avant / après packshot.\n\nCommente AVANT et je t'envoie le prompt en message privé. ✨\n\nBienvenue dans l'univers Calista.\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
+    "status": "published",
+    "caption": "Un rendu pro, sans studio ! 👀\n\nAu programme : avant / après packshot.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
     "rubrique": "S4 - Avant / après packshot",
     "keyword": "AVANT",
     "caption_fallback": "Un rendu pro, sans studio ! 👀\n\nAu programme : avant / après packshot.\n\n👉 Retrouve des prompts comme celui-ci sur Calista : lien en bio.\n\n#CalistaApp #PromptIA #CreationIA #IAAfrique #IntelligenceArtificielle",
     "cta_fallback": "Retrouve les prompts sur Calista",
     "hook": "Un rendu pro, sans studio !",
-    "cta": "Commente AVANT pour le prompt",
+    "cta": "Retrouve les prompts sur Calista",
     "slides": [
       {
         "image": "https://firebasestorage.googleapis.com/v0/b/calista-75491.firebasestorage.app/o/prompts%2F1789720175666-1000420138.png?alt=media&token=8ab4b1cd-6e1a-4688-93e6-5cfe50559aef",
@@ -1345,6 +1345,10 @@
       "PUj9f2Itni9Om7xoJjMf",
       "PnPrArXPFuxC4GBCV6bA",
       "y9bsEJEdCsBEUqkt1Aj9"
-    ]
+    ],
+    "keyword_active": false,
+    "video_url": "https://cdn.jsdelivr.net/gh/kadymauryne/calista-content@4416639ff0f2b0c959151a8635e741ceb9ec4e2d/videos/cal-20270102-1100.mp4",
+    "ig_media_id": "17897757681624131",
+    "published_at": "2027-01-02T11:01:35+00:00"
   }
 ]
